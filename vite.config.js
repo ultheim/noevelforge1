@@ -7,5 +7,5 @@ export default defineConfig({
   // IMPORTANT: Change 'novelforge' to your actual GitHub repo name
   // If your repo is https://github.com/yourname/novelforge, keep it as-is
   // If your repo is https://github.com/yourname/my-writing-app, change to '/my-writing-app/'
-  base: '/novelforge/',
+  base: '/noevelforge1/',
 })
